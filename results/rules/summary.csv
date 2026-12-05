@@ -1,0 +1,7 @@
+rule,seed,steps,success,terminated,truncated,peak_reward,peak_step,final_reward
+random,0,50,False,False,True,0.4341296192,4,0.0
+center,0,50,False,False,True,0.3253212777,2,0.0
+random,1,50,False,False,True,0.0,1,0.0
+center,1,50,False,False,True,0.4637278925,26,0.0
+random,2,50,False,False,True,0.0,1,0.0
+center,2,50,False,False,True,0.0,1,0.0

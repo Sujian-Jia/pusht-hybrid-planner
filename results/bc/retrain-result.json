@@ -1,0 +1,7 @@
+{
+  "initial_train_mse": 1.0041097402572632,
+  "last_train_mse": 0.055927056819200516,
+  "initial_val_mse": 1.0485012531280518,
+  "best_val_mse": 0.6937506198883057,
+  "best_epoch": 7
+}

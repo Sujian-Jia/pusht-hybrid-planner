@@ -1,0 +1,20 @@
+{
+  "random": {
+    "successes": 0,
+    "episodes": 20,
+    "mean_peak_reward": 0.096100416625,
+    "mean_final_reward": 5.88669e-05
+  },
+  "center": {
+    "successes": 0,
+    "episodes": 20,
+    "mean_peak_reward": 0.1790362854,
+    "mean_final_reward": 0.013948082625
+  },
+  "bc": {
+    "successes": 0,
+    "episodes": 20,
+    "mean_peak_reward": 0.17914708012500002,
+    "mean_final_reward": 0.12342880241500001
+  }
+}

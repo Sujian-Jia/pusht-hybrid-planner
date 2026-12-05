@@ -1,0 +1,131 @@
+{
+  "dataset": "lerobot/pusht",
+  "revision": "7628202a2180972f291ba1bc6723834921e72c19",
+  "fps": 10,
+  "episode_count": 206,
+  "frame_count": 25650,
+  "rgb_shape_per_frame": [
+    96,
+    96,
+    3
+  ],
+  "rgb_dtype": "uint8",
+  "rgb_range": [
+    0,
+    255
+  ],
+  "color_order": "RGB",
+  "world_coordinates": "x right, y down in the 512 x 512 simulator space",
+  "state": {
+    "shape": [
+      2
+    ],
+    "dtype": "float32",
+    "min": [
+      13.45642375946045,
+      32.93829345703125
+    ],
+    "max": [
+      496.14617919921875,
+      510.9578857421875
+    ]
+  },
+  "action": {
+    "shape": [
+      2
+    ],
+    "dtype": "float32",
+    "min": [
+      12.0,
+      25.0
+    ],
+    "max": [
+      511.0,
+      511.0
+    ]
+  },
+  "episodes": [
+    {
+      "episode_id": 0,
+      "start": 0,
+      "end": 161,
+      "video_start_sec": 0.0,
+      "video_end_sec": 16.1,
+      "done_frames": 2,
+      "last_success": false,
+      "first_state": [
+        222.0,
+        97.0
+      ],
+      "first_action": [
+        233.0,
+        71.0
+      ],
+      "rgb_at_pusher": [
+        81,
+        124,
+        247
+      ]
+    },
+    {
+      "episode_id": 1,
+      "start": 161,
+      "end": 279,
+      "video_start_sec": 16.1,
+      "video_end_sec": 27.900000000000002,
+      "done_frames": 2,
+      "last_success": false,
+      "first_state": [
+        87.0,
+        285.0
+      ],
+      "first_action": [
+        111.0,
+        270.0
+      ],
+      "rgb_at_pusher": [
+        79,
+        123,
+        255
+      ]
+    },
+    {
+      "episode_id": 2,
+      "start": 279,
+      "end": 420,
+      "video_start_sec": 27.900000000000002,
+      "video_end_sec": 42.0,
+      "done_frames": 2,
+      "last_success": false,
+      "first_state": [
+        218.0,
+        65.0
+      ],
+      "first_action": [
+        247.0,
+        63.0
+      ],
+      "rgb_at_pusher": [
+        84,
+        123,
+        255
+      ]
+    }
+  ],
+  "env_observation": {
+    "pixels": {
+      "shape": [
+        96,
+        96,
+        3
+      ],
+      "dtype": "uint8"
+    },
+    "agent_pos": {
+      "shape": [
+        2
+      ],
+      "dtype": "float64"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "data_root": "data\\pusht\\7628202a2180972f291ba1bc6723834921e72c19",
+  "out_dir": "runs\\bc-train-2026-12-04",
+  "device": "cuda",
+  "seed": 42,
+  "split_seed": 2026,
+  "epochs": 35,
+  "batch_size": 256,
+  "lr": 0.001,
+  "overfit_batch": false,
+  "dataset": "lerobot/pusht",
+  "revision": "7628202a2180972f291ba1bc6723834921e72c19",
+  "device_used": "cuda",
+  "torch": "2.6.0+cu124",
+  "python": "3.12.16 (main, Dec  1 2026, 16:01:46) [MSC v.1944 64 bit (AMD64)]",
+  "cuda": "12.4",
+  "optimizer": "AdamW",
+  "hardware": "NVIDIA GeForce RTX 3080",
+  "command": "python train_bc.py --device cuda --out-dir runs/bc-train-2026-12-04"
+}

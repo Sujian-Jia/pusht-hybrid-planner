@@ -1,0 +1,30 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 虚拟环境与工具链
+.venv/
+.venv-train/
+.tools/
+
+# 示范数据与实验输出
+data/
+runs/
+outputs/
+checkpoints/
+
+# 离线安装包
+wheels/
+
+# 本地资料
+/_local/
+
+# 系统及编辑器产物
+*.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
+.DS_Store
