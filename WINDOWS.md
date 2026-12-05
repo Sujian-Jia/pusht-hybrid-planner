@@ -31,4 +31,4 @@ python -m venv .venv-train
 .\.venv-train\Scripts\python.exe benchmark_planner.py --checkpoint weights/ranker-v1.pt --seeds 1000 1001 1002 --max-steps 400 --out-dir runs/quick-planner
 ```
 
-`play_pusht.py` 需要桌面会话。`benchmark_planner.py` 可无窗口运行。若单机进程数受限，可从 `--workers 1` 开始。完整窗口按键、示范检查、BC 和排序网络复现命令见 [中文 README](README.zh-CN.md)。
+`play_pusht.py` 需要桌面会话。`benchmark_planner.py` 可无窗口运行。若单机进程数受限，可从 `--workers 1` 开始。完整窗口按键、示范检查、BC 和排序网络复现命令见 [中文 README](README.md)。
